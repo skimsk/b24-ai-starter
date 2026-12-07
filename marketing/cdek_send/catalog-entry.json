@@ -1,0 +1,60 @@
+{
+ "id": "app_59180",
+ "code": "degtyaryov.cdek_send",
+ "type": "REST",
+ "displayName": "Отправка СДЭК из сделки",
+ "menuName": "Отправка СДЭК",
+ "short": "Накладные СДЭК, тарифы и трек-номер прямо в сделке",
+ "eula": "https://1daa.ru/cdek-send-integration/license/",
+ "privacy": "https://1daa.ru/cdek-send-integration/privacy/",
+ "storeUrl": "https://www.bitrix24.ru/apps/app/degtyaryov.cdek_send/",
+ "otherRegions": [],
+ "categories": [
+  "crm_delivery",
+  "automation_robots",
+  "configuration_delivery"
+ ],
+ "categoryLabels": [
+  "Доставки",
+  "Роботы",
+  "Приложения для доставки"
+ ],
+ "tags": [],
+ "monetization": "FREE",
+ "priceType": null,
+ "price": null,
+ "inAppPurchases": false,
+ "iconUrl": "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/7e5/ymicknz2e3en42uo6yh9of2lq2az71f5/icon-650.jpg",
+ "screenshots": [
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/cf8/pdqdjtbji1jbtv80pmb5rg3s6q6av95d/01.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/324/dr8b9tpv99vbmvt6wlzxt4ogldc8ofs8/02.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/314/so569hhjxlx2fvn5j3fbmctzwb7ix3j5/03.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/eaf/vlsm5atqo956l7t3nsky3g9mtew7y7fl/04.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/5c1/vx1elokbkx31pu38xwjpw9dikx10nzxi/05.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/09d/2qhh7uvtrlogeuo7by7wbas4hs3de2n5/06.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/055/s9zs1294lmp766rd2d3at5uyirand68a/07.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/5fb/w7b46cc3dr2iih2rpdn4yfm9hen5sr49/08.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/611/dx1fymwkomq2631bt6wi0xxcpdwn05r5/09.png",
+  "https://util.1c-bitrix.ru/upload/bx24vendor_app_description/c12/uiqegccf1m40piwiisiaglq4unkm3zx0/10.png"
+ ],
+ "versionNumber": 1,
+ "placements": [
+  "CRM_DEAL_DETAIL_TAB",
+  "CRM_DYNAMIC_DETAIL_TAB",
+  "CRM_DEAL_LIST_MENU",
+  "CRM_DYNAMIC_LIST_MENU"
+ ],
+ "scopes": [
+  "bizproc",
+  "catalog",
+  "crm",
+  "imopenlines",
+  "placement",
+  "task",
+  "user_brief"
+ ],
+ "minTariff": "B24_BASIC",
+ "publishedAt": "2026-12-07",
+ "installs": 0,
+ "note": "full, installInstruction, support, changelog: take from vendor cabinet apps_get app_59180 (ru) — same text as the marketplace card"
+}
